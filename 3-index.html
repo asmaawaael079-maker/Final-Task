@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Final Task</title>
+<style>
+body {
+font-family:  Arial, sans-serif;
+background-color: #f7f7f7;
+margin: 20px;
+line-height: 1.8;
+}
+h1 {
+color: #1b4f8a;
+text-align: center;
+}
+h2 {
+color: #1b4f8a;
+}
+  h3{
+    color: #2a6f97;
+    }
+p {
+  font-family: Arial;
+font-size: 17px;
+}
+
+  
+table {
+border-collapse: collapse;
+width: 100%;
+}
+th {
+background-color: #209cff;
+}
+td, th {
+border: 1px solid #949494;
+padding: 8px;
+}
+img {
+max-width: 100%;
+}
+button {
+background-color: #1dc8fe;
+color: white;
+border: none;
+border-radius: 6px;
+padding: 10px 16px;
+margin: 5px;
+font-size: 16px;
+}
+#welcome {
+color: #233943;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h1>تقرير عن لغة CSS ولمسات الجمال</h1>
+<p>اسم الطالبة: أسماء وائل علي السيد صابر</p>
+<p>الرقم الجامعي: 2503681</p>
+<p>تحت اشراف:د مها زغلول</p>
+<hr>
+  <marquee behavior="scroll" direction="right">تطبيقات الانترنت ومنصات التواصل الاجتماعي</marquee>
+  
+  <button onclick="showWelcome()">اضغط هنا للترحيب</button>
+<button onclick="changeBackground()">غيّر لون الخلفية</button>
+<p id="welcome"></p>
+<h2>المقدمة:</h2>
+<p>
+تعتبر لغة CSS من أهم اللغات المستخدمة في تصميم مواقع الإنترنت وهي المسؤولة عن الشكل النهائي للموقع فكرة التقرير هذا هو توضيح دورها وأهميتها وكيف أنها تحول صفحة عادية إلى صفحة منظمة وجميلة وسهلة الاستخدام.
+</p>
+<h2>«عرض الموضوع»</h2>
+<h3>أولاً: ما هي لغة CSS</h3>
+<p>
+CSS هي اختصار لـ Cascading Style Sheets وهي لغة برمجة خاصة بالتنسيق فقط لو اعتبرنا أن HTML هو الذي يبني جسم الموقع فإن CSS هي التي تعطيه اللون والشكل والتنظيم وظيفتها الأساسية هي فصل المحتوى عن التصميم
+</p>
+  
+<img src="IMG-1.jpg" alt="صورة توضح الفرق بين HTML و CSS" width="300">
+<h3>ثانياً: أنواع CSS</h3>
+<p>1. Inline CSS:<br>
+بنكتبه جوه السطر نفسه.<br>
+مثال: نكتب p style="color: red" وبعدين نقفلها بـ /p</p>
+  
+<p>2. Internal CSS:<br>
+بنكتبه داخل صفحة الـ HTML نفسها في وسم style
+  <br>
+مثال:<br>
+نكتب style في الأول، وبعدها القواعد، وفي الآخر نقفلها بـ /style</p>
+<p>3. External CSS:<br>
+وده أفضل نوع وأكثر واحد بنستخدمه بنعمل ملف خارجي اسمه style.css ونربطه بالصفحة.<br>
+مثال:<br>
+نكتب link rel="stylesheet" href="style.css"</p>
+<h3>ثالثاً: أهم الخصائص ولمسات الجمال</h3>
+  
+<p>1. الألوان والخلفيات: خاصية color للتحكم في لون النص و background-color للخلفية.</p>
+  
+<p>2. الخطوط: خاصية font-size للتحكم في الحجم و font-family لنوع الخط.</p>
+  
+<p>3. نموذج الصندوق Box Model: وده مهم جداً كل عنصر في الصفحة يعتبر صندوق له هامش margin وحشو padding وحدود border.</p>
+  
+<p>4. التخطيط Layout: خاصية flexbox و grid اللي بيخلونا نحط الصور جنب بعض ونظبط الموقع على الموبايل.</p>
+
+<h3>جدول ملخص:</h3>
+<table border="3" cellpadding="10">
+<tr>
+<th>النوع / الخاصية</th>
+<th>مكان الكتابة</th>
+<th>المثال</th>
+</tr>
+<tr>
+<td>Inline CSS</td>
+<td>جوه السطر</td>
+<td>style="color:red;"</td>
+</tr>
+<tr>
+<td>Internal CSS</td>
+<td>داخل &lt;style&gt;</td>
+<td>p { color: #97d0ff; }</td>
+</tr>
+<tr>
+<td>External CSS</td>
+<td>ملف خارجي</td>
+<td>link href="style.css"</td>
+</tr>
+<tr>
+<td>Box Model</td>
+<td>تنظيم العنصر</td>
+<td>margin, padding, border</td>
+</tr>
+</table>
+<h2>الخاتمة:</h2>
+<p>
+من خلال هذا التقرير نجد أن CSS ليست مجرد لغة ألوان بل هي أساس جمال وتنظيم أي موقع إلكتروني. تعلمها يعتبر خطوة ضرورية لكل من يريد الدخول في مجال تصميم الويب لأنها تعطي للمصمم حرية كاملة في الإبداع.
+</p>
+<h2>المراجع:</h2>
+<ul>
+<li>محاضرات مادة تطبيقات الانترنت والسكشن</li>
+<li><a href="https://www.w3schools.com/css/">موقع W3Schools</a></li>
+<li><a href="https://developer.mozilla.org/ar/docs/Web/CSS">كتاب تصميم مواقع الانترنت - MDN</a></li>
+</ul>
+<script>
+function showWelcome() {
+document.getElementById("welcome").innerHTML=" ❤أهلا بك في صفحتي";
+}
+function changeBackground() {
+document.body.style.backgroundColor = "#dfdede";
+}
+</script>
+</body>
+</html>
